@@ -11,6 +11,8 @@ class TestEditDistance(unittest.TestCase):
         import editdistance
         self.assertEqual(False, editdistance.eval_criterion('abcb', 'aeca', 1))
         self.assertEqual(True, editdistance.eval_criterion('abc', 'aec', 1))
+        # Regression: i%1 bug caused equal strings with thr=0 to incorrectly return False
+        self.assertEqual(True, editdistance.eval_criterion('abc', 'abc', 0))
    
     def test_dp_editdistance(self):
         from editdistance.bycython import eval_dp

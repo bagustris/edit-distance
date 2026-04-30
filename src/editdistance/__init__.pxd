@@ -1,2 +1,2 @@
 # cython: language_level=3
-from editdistance.bycython cimport eval, eval_criterion
+from editdistance.bycython cimport eval, eval_criterion, eval_dp
