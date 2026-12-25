@@ -5,7 +5,7 @@ build-backend = "pdm.backend"
 
 [project]
 name = "editdistance"
-version = "0.8.1"
+version = "1.1.0"
 description = "Fast implementation of the edit distance (Levenshtein distance)"
 authors = [
     {name = "Hiroyuki Tanaka", email = "aflc0x@gmail.com"},
